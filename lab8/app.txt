@@ -1,0 +1,5 @@
+Base application code
+Feature A:Login Module
+Feature B:Student Registration
+Feature C:Attendance Module
+Feature D:Fee Management
